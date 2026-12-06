@@ -6,25 +6,25 @@ cask "homereach" do
     end
   end
 
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     on_arm do
-      sha256 "478662a45761b5ab2c7ca03bc18dff101d327789102b486c450919ea6465310b"
+      sha256 "1e298b9b8615e57dac854f9137db0bef8036a04396c65e328b8e404efcb96dca"
       url "https://github.com/homereach/homereach/releases/download/v#{version}/homereach_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "bc6fe1fbd3fb506f2e4bf92b7d1fcaf877fd4334b452adda7a06d66da3425c3d"
+      sha256 "e46e9b9f929a594530fbcd948954bdf98dd10a194a2376cc2d904930bd31b746"
       url "https://github.com/homereach/homereach/releases/download/v#{version}/homereach_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "7987006cc3ed2934cbe5b207a1bbe0f9ca8c5ca97262f0dc7f795136bd641531"
+      sha256 "a018d379d7155c5dae10fe913f7d30053000c240d8f305d88902e2fca8c23f3e"
       url "https://github.com/homereach/homereach/releases/download/v#{version}/homereach_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "36651044a56c5a20836ef83556924e6d7d47b6b5778a3626a22ac8a64b4f67e1"
+      sha256 "0838130f63e503b1acafaa1e4ccc403b1fe35250dec1b3dc4342038aafdbe689"
       url "https://github.com/homereach/homereach/releases/download/v#{version}/homereach_#{version}_linux_amd64.tar.gz"
     end
   end
